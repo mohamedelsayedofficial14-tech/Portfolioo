@@ -1,0 +1,26 @@
+قائمة الملفات التي يجب إعادة تسميتها قبل الرفع:
+
+1. png.png → profile_photo.png
+2. غلاف.png → cover.png
+3. دمج-1.png → merge_1.png
+4. Screenshot-2025-12-11-211332.png → hero_background.png
+5. Screenshot 2025-12-12 130739.png → video_thumbnail.png
+6. تدريب.mp4 → training.mp4
+7. Logo Branding_#briemzo #logo... → rehearsal_branding.jfif
+8. Lux Film Logo Design and Brand Identity.jfif → lux_films_branding.jfif
+9. download (22).jfif → thumbnail_1.jfif
+10. Reda Al Farouk Educational Foundation - Zakaria Ali.jfif → thumbnail_2.jfif
+11. YouTube Thumbnail (1).jfif → thumbnail_3.jfif
+12. youtube thumbail.jfif → thumbnail_4.jfif
+13. Youtube thumbnail design.jfif → thumbnail_5.jfif
+14. 04d4ad10-5efc-45ef-a7dc-ce7d690a6ee1.png → character_1.png
+15. 531574f7-b9e6-4b9e-b6a7-276a96db6377.png → character_2.png
+16. 5d440f66-82a6-482a-827d-6427e359c680.png → character_3.png
+17. a67b8eb6-279c-4279-8ac6-f8acf3fe467d.png → character_4.png
+18. b0c3aa08-7f5a-47f5-bbab-bbba5ba7e5c3 (1).png → character_5.png
+
+ملاحظات:
+- بعد إعادة التسمية، تأكد أن جميع الملفات موجودة
+- جميع الأسماء الآن إنجليزية بدون مسافات أو رموز خاصة
+- تأكد من نسخ الملفات قبل إعادة التسمية
+
